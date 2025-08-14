@@ -39,7 +39,7 @@ MentorBitVL53::MentorBitVL53(){
 void MentorBitVL53::begin(uint16_t time_budget = 200){
 
     Wire.begin();
-    vl53.begin(0x52, &Wire);
+    vl53.begin(0x29, &Wire);
     vl53.startRanging();
     vl53.setTimingBudget(time_budget);
     _last_distance = 0;
