@@ -16,9 +16,9 @@
         
 
     Autor: Digital Codesign
-    Version: 1.0.0
+    Version: 1.1.2
     Fecha de creación: Enero de 2024
-    Fecha de version: Enero de 2024
+    Fecha de version: Septiembre de 2026
     Repositorio: https://github.com/DigitalCodesign/MentorBit-VL53
     Descripcion: 
         Esta libreria esta especificamente diseñada para ser utilizada junto con 

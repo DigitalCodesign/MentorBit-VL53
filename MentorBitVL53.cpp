@@ -16,9 +16,9 @@
         
 
     Autor: Digital Codesign
-    Version: 1.0.0
+    Version: 1.1.2
     Fecha de creación: Enero de 2024
-    Fecha de version: Enero de 2024
+    Fecha de version: Septiembre de 2026
     Repositorio: https://github.com/DigitalCodesign/MentorBit-VL53
     Descripcion: 
         Esta libreria esta especificamente diseñada para ser utilizada junto con 
@@ -36,10 +36,10 @@ MentorBitVL53::MentorBitVL53(){
 
 }
 
-void MentorBitVL53::begin(uint16_t time_budget = 200){
+void MentorBitVL53::begin(uint16_t time_budget){
 
     Wire.begin();
-    vl53.begin(0x29, &Wire);
+    vl53.begin(0x52, &Wire);
     vl53.startRanging();
     vl53.setTimingBudget(time_budget);
     _last_distance = 0;
